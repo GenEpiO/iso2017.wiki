@@ -1,1 +1,1 @@
-Consult the main (code) folder's ReadMe.md file for details on this specification.
+Consult the main (code) folder's README.md file for details on this specification.
